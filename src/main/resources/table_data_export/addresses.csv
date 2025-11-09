@@ -1,0 +1,9 @@
+address_id,user_id,address_type,street,city,state,postal_code,country,is_primary,created_at,created_by,updated_at,updated_by
+1,1,HOME,"123 MG Road",Bangalore,Karnataka,560001,India,1,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+2,1,WORK,"Tech Park, Whitefield",Bangalore,Karnataka,560066,India,0,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+3,2,HOME,"45 Anna Nagar",Chennai,"Tamil Nadu",600040,India,1,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+4,2,WORK,"Creative Studio, T Nagar",Chennai,"Tamil Nadu",600017,India,0,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+5,3,HOME,"78 FC Road",Pune,Maharashtra,411005,India,1,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+6,4,HOME,"21 Salt Lake",Kolkata,"West Bengal",700064,India,1,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+7,4,WORK,"Digital Space, Sector 5",Kolkata,"West Bengal",700091,India,0,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+8,5,HOME,"9 Residency Road",Hyderabad,Telangana,500001,India,1,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL

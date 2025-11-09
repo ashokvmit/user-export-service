@@ -1,0 +1,6 @@
+profile_id,user_id,bio,occupation,nationality,created_at,created_by,updated_at,updated_by
+1,1,"Software engineer passionate about cloud and distributed systems.","Software Engineer",Indian,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+2,2,"Loves designing and painting. Works as a UX designer.","UX Designer",Indian,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+3,3,"Full-stack developer and open-source contributor.",Developer,Indian,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+4,4,"Digital marketer with a keen interest in social media analytics.","Digital Marketer",Indian,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+5,5,"Senior architect specialized in microservices and Kafka.","Technical Architect",Indian,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL

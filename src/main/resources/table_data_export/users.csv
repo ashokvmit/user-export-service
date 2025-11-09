@@ -1,0 +1,6 @@
+user_id,first_name,last_name,email,phone_number,gender,date_of_birth,created_at,created_by,updated_at,updated_by
+1,Ashok,Selvaraj,ashok.selvaraj@example.com,+91-9876543210,MALE,1990-05-12,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+2,Priya,Kumar,priya.kumar@example.com,+91-9812345678,FEMALE,1992-08-24,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+3,Ravi,Iyer,ravi.iyer@example.com,+91-9823456789,MALE,1988-02-17,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+4,Ananya,Menon,ananya.menon@example.com,+91-9799999999,FEMALE,1995-12-03,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
+5,Karthik,Raj,karthik.raj@example.com,+91-9123456789,MALE,1987-09-10,"2025-11-09 23:03:37",SYSTEM,"2025-11-09 23:03:37",NULL
